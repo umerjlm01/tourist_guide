@@ -1,0 +1,65 @@
+Analyzing tourist_app...                                        
+
+  error • The name 'AuthBloc' isn't a type, so it can't be used as a type argument • lib/app/router.dart:242:39 • non_type_as_type_argument
+   info • Dangling library doc comment • lib/core/error/exceptions.dart:2:1 • dangling_library_doc_comments
+   info • Angle brackets will be interpreted as HTML • lib/core/error/failures.dart:4:67 • unintended_html_in_doc_comment
+warning • Unused import: '../../domain/entities/review.dart' • lib/data/models/destination_model.dart:2:8 • unused_import
+  error • Target of URI doesn't exist: '../../datasources/local/hive_local_datasource.dart' • lib/data/repositories/auth_repository_impl.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../models/user_model.dart' • lib/data/repositories/auth_repository_impl.dart:6:8 • uri_does_not_exist
+  error • Undefined class 'AuthLocalDataSource' • lib/data/repositories/auth_repository_impl.dart:13:9 • undefined_class
+  error • Undefined class 'AuthLocalDataSource' • lib/data/repositories/auth_repository_impl.dart:15:32 • undefined_class
+  error • The method 'UserModel' isn't defined for the type 'AuthRepositoryImpl' • lib/data/repositories/auth_repository_impl.dart:57:7 • undefined_method
+  error • The method 'UserModel' isn't defined for the type 'AuthRepositoryImpl' • lib/data/repositories/auth_repository_impl.dart:80:21 • undefined_method
+  error • The method 'UserModel' isn't defined for the type 'AuthRepositoryImpl' • lib/data/repositories/auth_repository_impl.dart:109:7 • undefined_method
+  error • Target of URI doesn't exist: '../../datasources/local/hive_local_datasource.dart' • lib/data/repositories/destination_repository_impl.dart:8:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../datasources/mock/mock_destination_datasource.dart' • lib/data/repositories/destination_repository_impl.dart:9:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../models/destination_model.dart' • lib/data/repositories/destination_repository_impl.dart:10:8 • uri_does_not_exist
+  error • Undefined class 'MockDestinationDataSource' • lib/data/repositories/destination_repository_impl.dart:20:9 • undefined_class
+  error • Undefined class 'HiveLocalDataSource' • lib/data/repositories/destination_repository_impl.dart:21:9 • undefined_class
+  error • Undefined class 'MockDestinationDataSource' • lib/data/repositories/destination_repository_impl.dart:25:14 • undefined_class
+  error • Undefined class 'HiveLocalDataSource' • lib/data/repositories/destination_repository_impl.dart:26:14 • undefined_class
+  error • Target of URI doesn't exist: '../../datasources/local/hive_local_datasource.dart' • lib/data/repositories/favorites_repository_impl.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../models/destination_model.dart' • lib/data/repositories/favorites_repository_impl.dart:6:8 • uri_does_not_exist
+  error • Undefined class 'HiveLocalDataSource' • lib/data/repositories/favorites_repository_impl.dart:12:9 • undefined_class
+  error • Undefined class 'HiveLocalDataSource' • lib/data/repositories/favorites_repository_impl.dart:14:37 • undefined_class
+  error • Undefined name 'DestinationModel' • lib/data/repositories/favorites_repository_impl.dart:30:21 • undefined_identifier
+  error • Target of URI doesn't exist: '../../core/error/failures.dart' • lib/domain/usecases/auth/auth_usecases.dart:2:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../entities/user.dart' • lib/domain/usecases/auth/auth_usecases.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../repositories/auth_repository.dart' • lib/domain/usecases/auth/auth_usecases.dart:4:8 • uri_does_not_exist
+  error • Undefined class 'AuthRepository' • lib/domain/usecases/auth/auth_usecases.dart:8:9 • undefined_class
+  error • The name 'Failure' isn't a type, so it can't be used as a type argument • lib/domain/usecases/auth/auth_usecases.dart:12:17 • non_type_as_type_argument
+  error • The name 'UserEntity' isn't a type, so it can't be used as a type argument • lib/domain/usecases/auth/auth_usecases.dart:12:26 • non_type_as_type_argument
+  error • Undefined class 'AuthRepository' • lib/domain/usecases/auth/auth_usecases.dart:22:9 • undefined_class
+  error • The name 'Failure' isn't a type, so it can't be used as a type argument • lib/domain/usecases/auth/auth_usecases.dart:26:17 • non_type_as_type_argument
+  error • The name 'UserEntity' isn't a type, so it can't be used as a type argument • lib/domain/usecases/auth/auth_usecases.dart:26:26 • non_type_as_type_argument
+  error • Undefined class 'AuthRepository' • lib/domain/usecases/auth/auth_usecases.dart:37:9 • undefined_class
+  error • The name 'Failure' isn't a type, so it can't be used as a type argument • lib/domain/usecases/auth/auth_usecases.dart:41:17 • non_type_as_type_argument
+  error • Undefined class 'AuthRepository' • lib/domain/usecases/auth/auth_usecases.dart:48:9 • undefined_class
+  error • Target of URI doesn't exist: '../../core/error/failures.dart' • lib/domain/usecases/destination/get_destination_detail_usecase.dart:2:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../entities/destination.dart' • lib/domain/usecases/destination/get_destination_detail_usecase.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../repositories/destination_repository.dart' • lib/domain/usecases/destination/get_destination_detail_usecase.dart:4:8 • uri_does_not_exist
+  error • Undefined class 'DestinationRepository' • lib/domain/usecases/destination/get_destination_detail_usecase.dart:8:9 • undefined_class
+  error • The name 'Failure' isn't a type, so it can't be used as a type argument • lib/domain/usecases/destination/get_destination_detail_usecase.dart:12:17 • non_type_as_type_argument
+  error • The name 'Destination' isn't a type, so it can't be used as a type argument • lib/domain/usecases/destination/get_destination_detail_usecase.dart:12:26 • non_type_as_type_argument
+  error • Target of URI doesn't exist: '../../core/error/failures.dart' • lib/domain/usecases/destination/get_destinations_usecase.dart:2:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../entities/destination.dart' • lib/domain/usecases/destination/get_destinations_usecase.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../entities/category.dart' • lib/domain/usecases/destination/get_destinations_usecase.dart:4:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../repositories/destination_repository.dart' • lib/domain/usecases/destination/get_destinations_usecase.dart:5:8 • uri_does_not_exist
+   info • Angle brackets will be interpreted as HTML • lib/domain/usecases/destination/get_destinations_usecase.dart:10:19 • unintended_html_in_doc_comment
+  error • Undefined class 'DestinationRepository' • lib/domain/usecases/destination/get_destinations_usecase.dart:12:9 • undefined_class
+  error • The name 'Failure' isn't a type, so it can't be used as a type argument • lib/domain/usecases/destination/get_destinations_usecase.dart:16:17 • non_type_as_type_argument
+  error • The name 'Destination' isn't a type, so it can't be used as a type argument • lib/domain/usecases/destination/get_destinations_usecase.dart:16:31 • non_type_as_type_argument
+  error • Undefined class 'DestinationCategoryType' • lib/domain/usecases/destination/get_destinations_usecase.dart:19:5 • undefined_class
+  error • Undefined class 'DestinationRepository' • lib/domain/usecases/destination/get_destinations_usecase.dart:31:9 • undefined_class
+  error • The name 'Failure' isn't a type, so it can't be used as a type argument • lib/domain/usecases/destination/get_destinations_usecase.dart:35:17 • non_type_as_type_argument
+  error • The name 'Destination' isn't a type, so it can't be used as a type argument • lib/domain/usecases/destination/get_destinations_usecase.dart:35:31 • non_type_as_type_argument
+  error • The property 'message' can't be unconditionally accessed because the receiver can be 'null' • lib/features/auth/bloc/auth_bloc.dart:143:38 • unchecked_use_of_nullable_value
+  error • The argument type 'Object?' can't be assigned to the parameter type 'UserEntity'.  • lib/features/auth/bloc/auth_bloc.dart:144:35 • argument_type_not_assignable
+  error • The property 'message' can't be unconditionally accessed because the receiver can be 'null' • lib/features/auth/bloc/auth_bloc.dart:156:38 • unchecked_use_of_nullable_value
+  error • The argument type 'Object?' can't be assigned to the parameter type 'UserEntity'.  • lib/features/auth/bloc/auth_bloc.dart:157:35 • argument_type_not_assignable
+  error • The property 'message' can't be unconditionally accessed because the receiver can be 'null' • lib/features/destination/bloc/destination_bloc.dart:86:51 • unchecked_use_of_nullable_value
+  error • The property 'id' can't be unconditionally accessed because the receiver can be 'null' • lib/features/destination/bloc/destination_bloc.dart:88:60 • unchecked_use_of_nullable_value
+  error • The argument type 'Object?' can't be assigned to the parameter type 'Destination'.  • lib/features/destination/bloc/destination_bloc.dart:89:47 • argument_type_not_assignable
+  error • The property 'message' can't be unconditionally accessed because the receiver can be 'null' • lib/features/home/bloc/home_bloc.dart:198:56 • unchecked_use_of_nullable_value
+warning • Unused import: '../../../domain/entities/category.dart' • lib/features/home/screens/home_screen.dart:6:8 • unused_import
+
